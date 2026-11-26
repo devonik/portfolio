@@ -2,6 +2,7 @@
 title: "Supabase vs Custom Auth: What I Recommend for Early-Stage SaaS"
 description: Every SaaS founder faces the auth question early. Build it yourself or use Supabase? Here's my honest take after building both — and the 3 questions that make the decision easy.
 date: 2026-04-20
+tags: [auth, supabase, saas]
 image: /blog/supabase-vs-custom-auth.png
 minRead: 8
 author:

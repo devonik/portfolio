@@ -115,6 +115,7 @@ export default defineContentConfig({
         minRead: z.number(),
         featured: z.boolean().optional(),
         date: z.date(),
+        tags: z.array(z.string()).optional(),
         image: z.string().nonempty().editor({ input: 'media' }),
         author: createAuthorSchema(),
         sitemap: defineSitemapSchema()

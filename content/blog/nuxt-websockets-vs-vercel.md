@@ -2,6 +2,7 @@
 title: "Nuxt 4 WebSockets Are Elegant. Here's Why They Break on Vercel."
 description: A first-hand debugging story — Nuxt 4's native WebSocket API is the cleanest I've seen in a full-stack framework, but the Nitro Vercel preset never implements the upgrade handshake. Vercel supports WebSockets fine; Nuxt's adapter for it just doesn't exist yet.
 date: 2026-07-13
+tags: [nuxt, vercel, websockets]
 image: /blog/nuxt-websockets-vercel-hero.png
 minRead: 7
 author:

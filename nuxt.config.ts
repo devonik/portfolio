@@ -6,6 +6,7 @@ export default defineNuxtConfig({
     '@nuxt/ui',
     '@nuxtjs/seo',
     '@nuxt/content',
+    'nuxt-content-webmcp',
     '@vueuse/nuxt',
     'motion-v/nuxt'
   ],
@@ -38,6 +39,10 @@ export default defineNuxtConfig({
       routes: ['/'],
       crawlLinks: true
     }
+  },
+
+  contentWebmcp: {
+    collections: ['blog']
   },
 
   eslint: {

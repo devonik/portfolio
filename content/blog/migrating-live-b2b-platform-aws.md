@@ -2,6 +2,7 @@
 title: "Migrating a Live B2B Platform to AWS Without Stopping the Business"
 description: A four-year migration moved a veterinary industry webshop off a legacy monolith onto an orchestrated AWS architecture, service by service, without ever pausing the live business.
 date: 2026-07-10
+tags: [aws, migration, architecture, case-study]
 image: /blog/migrating-live-b2b-platform-aws-hero.png
 minRead: 9
 author:

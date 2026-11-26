@@ -2,6 +2,7 @@
 title: "Vue vs React: What Vapor Mode Actually Changes"
 description: I've built every business project on Vue and Nuxt for seven years, and two recent ones in React and Next.js instead. Here's what genuinely felt different for headless CMS frontends, and why Vue just walked away from the virtual DOM entirely.
 date: 2026-08-26
+tags: [vue, react, headless-cms]
 image: /blog/vue-vs-react-hero.png
 minRead: 6
 author:

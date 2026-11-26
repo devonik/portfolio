@@ -2,6 +2,7 @@
 title: "One Maintenance Session on an Agent-Assisted Client Project"
 description: 75 commits, 141 tests, and a schema tool that's banned from the project on purpose. What one maintenance pass on a Claude-Code-assisted booking site actually surfaced, once the seams started showing.
 date: 2026-08-18
+tags: [ai-agents, claude-code, nextjs, case-study]
 image: /blog/agent-maintenance-session-hero.png
 minRead: 7
 featured: true

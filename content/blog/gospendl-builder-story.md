@@ -2,6 +2,7 @@
 title: "Building GoSpendl: A Bitcoin Product Search Engine, End to End"
 description: A product search platform for the Bitcoin community, built solo - the crawler that scales without burning LLM tokens, the realtime layer that broke on Vercel, the $5/month host that runs it all. Here's the whole build, and where it stands now.
 date: 2026-08-06
+tags: [nuxt, crawling, side-project, case-study]
 image: /blog/gospendl-builder-story-hero.png
 minRead: 7
 author:

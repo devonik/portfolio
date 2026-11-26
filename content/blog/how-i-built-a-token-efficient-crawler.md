@@ -2,6 +2,7 @@
 title: "How I Built a Token-Efficient Crawler for 900+ Shops with Crawl4AI"
 description: I needed to crawl 900+ e-commerce shops dynamically for GoSpendl. Here's how I combined Crawl4AI's LLM Strategy for one-time schema discovery with CSS Extraction for production crawls — and why that matters for token costs.
 date: 2025-11-14
+tags: [crawling, llm, side-project]
 image: /blog/explore-ai-crawling/hero.png
 minRead: 8
 author:

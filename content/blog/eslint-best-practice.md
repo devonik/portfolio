@@ -2,6 +2,7 @@
 title: "ESLint Without Prettier: One Tool for Formatting and Linting in TypeScript"
 description: Skip the Prettier setup. This lightweight ESLint config handles both formatting and linting for TypeScript projects — ready to install in 5 minutes.
 date: 2025-04-23
+tags: [typescript, eslint, tooling]
 image: /blog/eslint-best-practices-hero.png
 minRead: 8
 author:

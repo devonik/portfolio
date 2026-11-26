@@ -2,6 +2,7 @@
 title: "How to Migrate WordPress to Strapi Headless CMS (With 1,000+ Posts)"
 description: Step-by-step guide to migrating a WordPress site with 1,000+ posts and media to a Strapi headless CMS using WPEscape, a purpose-built WordPress to Strapi migration tool.
 date: 2026-03-06
+tags: [wordpress, strapi, headless-cms, migration]
 image: /blog/wordpress-to-strapi.png
 minRead: 8
 author:

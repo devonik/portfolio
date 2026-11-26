@@ -2,6 +2,7 @@
 title: "How Claude Skills + MCP Track My Capital Gains Tax"
 description: I run ETFs through two brokers that don't talk to each other. Here's how a Claude skill and an MCP-backed tracker keep them reconciled against one shared tax-free allowance.
 date: 2026-08-24
+tags: [ai-agents, claude-code, mcp, side-project]
 image: /blog/capital-gains-tracker-claude-skills-mcp-hero.png
 minRead: 6
 author:

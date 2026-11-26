@@ -2,6 +2,7 @@
 title: "Storyblok as a WordPress Alternative: One Client Build"
 description: A booking site for a family-course studio, built in about two months. What went into Storyblok, what stayed in Postgres, and why the client maintains her own content without calling me.
 date: 2026-09-15
+tags: [storyblok, headless-cms, nextjs, case-study]
 image: /blog/storyblok-wordpress-alternative-hero.png
 minRead: 7
 author:

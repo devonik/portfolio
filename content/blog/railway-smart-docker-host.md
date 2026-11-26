@@ -2,6 +2,7 @@
 title: "Host Your Docker Container on Railway in 5 Minutes (8GB RAM for $5)"
 description: I needed 4GB+ RAM to self-host Crawl4AI for GoSpendl. Here's why Railway beat every alternative I looked at, and how I had it running in under 5 minutes with zero config.
 date: 2025-11-14
+tags: [docker, hosting, crawling]
 image: /blog/railway.png
 minRead: 4
 author:
