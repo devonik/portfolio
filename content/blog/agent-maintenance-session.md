@@ -5,7 +5,6 @@ date: 2026-08-18
 tags: [ai-agents, claude-code, nextjs, case-study]
 image: /blog/agent-maintenance-session-hero.png
 minRead: 7
-featured: true
 author:
   name: Niklas Grieger
   avatar:

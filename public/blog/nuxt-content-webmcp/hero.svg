@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#152238"/></linearGradient>
+    <radialGradient id="glow" cx="0.55" cy="0.42" r="0.55"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.22"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="150" y="70" width="300" height="350" rx="14" fill="#101a2e" stroke="#3b5578" stroke-width="2"/>
+  <rect x="178" y="98" width="244" height="24" rx="5" fill="#60a5fa" opacity="1"/>
+  <rect x="178" y="137" width="244" height="24" rx="5" fill="#60a5fa" opacity="1"/>
+  <rect x="178" y="176" width="244" height="24" rx="5" fill="#60a5fa" opacity="1"/>
+  <rect x="178" y="215" width="244" height="24" rx="5" fill="#3b5578" opacity="0.75"/>
+  <rect x="178" y="254" width="244" height="24" rx="5" fill="#3b5578" opacity="0.75"/>
+  <rect x="178" y="293" width="244" height="24" rx="5" fill="#3b5578" opacity="0.75"/>
+  <rect x="178" y="332" width="244" height="24" rx="5" fill="#3b5578" opacity="0.75"/>
+  <rect x="178" y="371" width="90" height="24" rx="5" fill="#3b5578" opacity="0.75"/>
+  <path d="M 450 110 C 650 110, 700 245, 810 245" fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.9"/>
+  <path d="M 450 149 C 650 149, 700 245, 810 245" fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.9"/>
+  <path d="M 450 188 C 650 188, 700 245, 810 245" fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.9"/>
+  <path d="M 450 227 C 650 227, 700 245, 810 245" fill="none" stroke="#8ca3c4" stroke-width="2" opacity="0.35"/>
+  <path d="M 450 266 C 650 266, 700 245, 810 245" fill="none" stroke="#8ca3c4" stroke-width="2" opacity="0.35"/>
+  <path d="M 450 305 C 650 305, 700 245, 810 245" fill="none" stroke="#8ca3c4" stroke-width="2" opacity="0.35"/>
+  <path d="M 450 344 C 650 344, 700 245, 810 245" fill="none" stroke="#8ca3c4" stroke-width="2" opacity="0.35"/>
+  <path d="M 450 383 C 650 383, 700 245, 810 245" fill="none" stroke="#8ca3c4" stroke-width="2" opacity="0.35"/>
+  <circle cx="880" cy="245" r="70" fill="#152238" stroke="#60a5fa" stroke-width="3"/>
+  <circle cx="880" cy="245" r="22" fill="#60a5fa"/>
+  <circle cx="880" cy="245" r="44" fill="none" stroke="#93c5fd" stroke-width="2" opacity="0.6"/>
+  <circle cx="290" cy="383" r="8" fill="#f7931a"/>
+  <text x="70" y="525" font-family="Arial, sans-serif" font-weight="700" font-size="48" fill="#e2e8f0">WebMCP for Nuxt Content</text>
+  <text x="70" y="580" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#8ca3c4">Agents read your whole blog, chunk by chunk</text>
+</svg>
